@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How AI Really Learns</title>
+<meta name="description" content="An animated explainer: weights, pretraining, fine-tuning, reinforcement learning, LoRA, RAG and the harness, told as the story of Jony going to med school.">
+<meta property="og:title" content="How AI Really Learns">
+<meta property="og:description" content="AI training is behaviour training, not knowledge data. Follow Jony from middle school to the hospital.">
+<meta property="og:image" content="https://griiettner.github.io/ai-taining-explainer/out/youtube/thumbnail_b.png">
+<style>
+  :root { --bg:#FFF6E5; --ink:#1B2238; --coral:#F26B5B; --teal:#1F9E8F; --card:#fff; --line:#1B2238; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141A2D; --ink:#F4EFE6; --card:#1D2540; --line:#F4EFE6; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.55 "Avenir Next", Avenir, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.1; margin: 0 0 8px; }
+  h1 span { color: var(--coral); }
+  p.lead { font-size: 19px; margin: 0 0 24px; max-width: 680px; }
+  video { width: 100%; border-radius: 16px; border: 3px solid var(--line); background: #000; display: block; }
+  .row { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 8px; }
+  a.btn { padding: 10px 18px; border-radius: 999px; border: 2.5px solid var(--line); color: var(--ink); text-decoration: none; font-weight: 700; background: var(--card); }
+  a.btn.main { background: var(--coral); color: #fff; }
+  a.btn:hover { transform: translateY(-1px); }
+  h2 { margin: 40px 0 12px; font-size: 24px; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 12px; overflow: hidden; border: 2.5px solid var(--line); }
+  th, td { text-align: left; padding: 9px 14px; border-bottom: 1px solid color-mix(in srgb, var(--line) 18%, transparent); }
+  th { background: color-mix(in srgb, var(--teal) 22%, var(--card)); }
+  tr:last-child td { border-bottom: 0; }
+  footer { margin-top: 40px; font-size: 14px; opacity: .8; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>How AI <span>Really</span> Learns</h1>
+  <p class="lead">Training an AI is not pouring knowledge into its brain. It is behaviour training, much closer to going to school. Follow Jony from middle school to the hospital and see what each piece does.</p>
+
+  <video controls preload="metadata" poster="out/youtube/thumbnail_b.png" src="out/jony_full.mp4"></video>
+
+  <div class="row">
+    <a class="btn main" href="https://www.youtube.com/watch?v=8TBxHF5FnKc">Watch on YouTube</a>
+    <a class="btn" href="out/jony_full.mp4" download>Download the video (63 MB)</a>
+    <a class="btn" href="player.html">Interactive player</a>
+    <a class="btn" href="https://github.com/griiettner/ai-taining-explainer">Source on GitHub</a>
+  </div>
+
+  <h2>The analogy</h2>
+  <table>
+    <tr><th>In the story</th><th>In AI</th></tr>
+    <tr><td>Jony</td><td>The model</td></tr>
+    <tr><td>The dials in his brain</td><td>Weights</td></tr>
+    <tr><td>Middle and high school</td><td>Pretraining</td></tr>
+    <tr><td>Med school</td><td>Fine-tuning</td></tr>
+    <tr><td>Clinical rotations with Dr. Rivera</td><td>Reinforcement learning from human feedback</td></tr>
+    <tr><td>Final exam</td><td>Evaluation</td></tr>
+    <tr><td>Diploma, with the padlock</td><td>The released model, weights frozen</td></tr>
+    <tr><td>Cardiology specialty</td><td>LoRA</td></tr>
+    <tr><td>Hospital library</td><td>RAG</td></tr>
+    <tr><td>The hospital's checks and policies</td><td>Harness</td></tr>
+  </table>
+
+  <footer>By <a href="https://github.com/griiettner">@griiettner</a>. Code and script under the MIT License. Music "Learning Together" made with Suno.</footer>
+</main>
+</body>
+</html>
