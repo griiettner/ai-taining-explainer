@@ -1,0 +1,14 @@
+{
+ "n": 0,
+ "label": "Credits",
+ "lead": 0.5,
+ "tail": 6.0,
+ "segs": [],
+ "cues": { "row": 0.5, "title": 0.9, "by": 1.6, "thanks": 2.6 },
+ "sfx": [
+  { "type": "pop", "at": "title", "f": 520 },
+  { "type": "ding", "at": "by", "f": 880, "gain": 0.16 },
+  { "type": "sparkle", "at": ["by", 0.15], "gain": 0.12 },
+  { "type": "pop", "at": "thanks", "f": 660, "gain": 0.12 }
+ ]
+}

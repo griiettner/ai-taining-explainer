@@ -1,0 +1,81 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Jony: How AI Really Learns</title>
+<style>
+  html, body { margin: 0; background: #10141f; color: #e8ecf4; font-family: 'Avenir Next', 'Helvetica Neue', Arial, sans-serif; overflow: hidden; }
+  #wrap { display: flex; flex-direction: column; align-items: center; height: 100vh; }
+  #stage { display: block; width: min(100vw, calc((100vh - 104px) * 16 / 9)); height: auto; background: #000; cursor: pointer; }
+  #bar { width: min(100vw, 1500px); box-sizing: border-box; padding: 10px 16px 0; display: flex; gap: 12px; align-items: center; }
+  #chips { width: min(100vw, 1500px); box-sizing: border-box; padding: 8px 16px; display: flex; gap: 8px; flex-wrap: wrap; }
+  button { font: inherit; font-weight: 700; font-size: 14px; border: 0; border-radius: 999px; padding: 7px 14px; background: #2a3350; color: #e8ecf4; cursor: pointer; }
+  button:hover { background: #3a4670; }
+  button.on { background: #F6B93B; color: #1F2A44; }
+  button.todo { opacity: .45; }
+  #play { min-width: 76px; background: #2BB3A3; color: #fff; }
+  #seek { flex: 1; accent-color: #F6B93B; }
+  #time { font-variant-numeric: tabular-nums; font-size: 14px; min-width: 96px; text-align: right; }
+  body.headless { background: #000; }
+  body.headless #bar, body.headless #chips { display: none; }
+  body.headless #stage { width: 1920px; height: 1080px; cursor: default; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <svg id="stage" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080"></svg>
+  <div id="bar">
+    <button id="play">Play</button>
+    <input id="seek" type="range" min="0" max="1000" value="0" step="1">
+    <span id="time">0:00 / 0:00</span>
+    <button id="cc" class="on" title="Subtitles (C)">CC</button>
+  </div>
+  <div id="chips"></div>
+</div>
+<audio id="audio" preload="auto"></audio>
+
+<script src="lib.js"></script>
+<script src="engine.js"></script>
+<script>
+  // Scene data and scene code. Missing files are simply skipped (the scene shows a "coming soon" card).
+  const v = Date.now();
+  for (const id of ['s1', 's2', 's3', 's4', 's5', 's6', 's7', 's8', 's9', 'lineup'])
+    for (const f of ['data/' + id + '.js', 'scenes/' + id + '.js']) document.write('<script src="' + f + '?v=' + v + '"><\/script>');
+</script>
+<script>
+  const headless = QUERY.get('headless') || navigator.webdriver;
+  if (headless) document.body.classList.add('headless');
+  else {
+    const audio = document.getElementById('audio'), seek = document.getElementById('seek'), play = document.getElementById('play'),
+      time = document.getElementById('time'), chips = document.getElementById('chips'), cc = document.getElementById('cc');
+    const L = sceneLayout(), TOTAL = totalTime();
+    let useAudio = false, clock = 0, last = performance.now(), playing = false;
+    audio.src = (ONLY ? 'out/audio/' + ONLY + '.wav' : 'out/full_audio.m4a') + '?v=' + Date.now();
+    audio.addEventListener('canplay', () => { useAudio = true; }, { once: true });
+    audio.addEventListener('ended', () => { playing = false; });
+    const fmt = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+    const now = () => useAudio ? audio.currentTime : clock;
+    const go = t => { t = Math.max(0, Math.min(TOTAL - 0.05, t)); clock = t; if (useAudio) audio.currentTime = t; };
+    const toggle = () => { playing = !playing; if (useAudio) { playing ? audio.play() : audio.pause(); } last = performance.now(); };
+    L.forEach(e => { const d = SCENE_DATA[e.id] || {}; const b = document.createElement('button');
+      b.textContent = (d.n ? d.n + '. ' : '') + (d.label || e.id); b.dataset.id = e.id; if (!SCENES[e.id]) b.className = 'todo';
+      b.onclick = () => go(e.start + 0.01); chips.appendChild(b); });
+    play.onclick = toggle; document.getElementById('stage').onclick = toggle;
+    cc.onclick = () => { window.SHOW_SUBS = !window.SHOW_SUBS; cc.classList.toggle('on', window.SHOW_SUBS); };
+    seek.oninput = () => go(seek.value / 1000 * TOTAL);
+    addEventListener('keydown', ev => { if (ev.code === 'Space') { ev.preventDefault(); toggle(); } if (ev.code === 'ArrowRight') go(now() + 5); if (ev.code === 'ArrowLeft') go(now() - 5); if (ev.key === 'c') cc.onclick(); });
+    (function loop() {
+      const p = performance.now();
+      if (playing && !useAudio) { clock += (p - last) / 1000; if (clock >= TOTAL) { clock = TOTAL - 0.05; playing = false; } }
+      last = p;
+      const t = now(); renderAt(t);
+      if (document.activeElement !== seek) seek.value = t / TOTAL * 1000;
+      time.textContent = fmt(t) + ' / ' + fmt(TOTAL); play.textContent = playing ? 'Pause' : 'Play';
+      const cur = L.find(e => t < e.start + e.total) || L[L.length - 1];
+      for (const b of chips.children) b.classList.toggle('on', cur && b.dataset.id === cur.id);
+      requestAnimationFrame(loop);
+    })();
+  }
+</script>
+</body>
+</html>

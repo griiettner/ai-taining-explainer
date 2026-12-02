@@ -1,0 +1,430 @@
+{
+ "n": 4,
+ "label": "Final exam and diploma",
+ "lead": 0.7,
+ "tail": 1.2,
+ "segs": [
+  {
+   "id": "a1",
+   "pause": 0.5,
+   "text": "Johnny finally reaches his last year. He takes the final exams, graduates, and gets his diploma."
+  },
+  {
+   "id": "a2",
+   "pause": 0.45,
+   "text": "In A-I, the exam is evaluation: tests that check whether the model behaves the way we trained it to."
+  },
+  {
+   "id": "a3",
+   "pause": 0.8,
+   "text": "Pass, and the model is released, and its dials are locked. This is the model you actually talk to."
+  },
+  {
+   "id": "b1",
+   "pause": 0.4,
+   "text": "Now Johnny is a doctor. But for all he studied, he's still not a cardiologist."
+  },
+  {
+   "id": "b2",
+   "pause": 0.4,
+   "text": "He knows medicine broadly, and he can handle most things well."
+  },
+  {
+   "id": "b3",
+   "pause": 0.8,
+   "text": "But he's a generalist, just like a general-purpose A-I model: capable at almost everything, an expert at nothing in particular."
+  },
+  {
+   "id": "c1",
+   "pause": 0.4,
+   "text": "And here's a common misconception: when you chat with it, it isn't learning."
+  },
+  {
+   "id": "c2",
+   "pause": 0.8,
+   "text": "Every patient walks in, gets seen, and Johnny's brain stays exactly the same."
+  },
+  {
+   "id": "d1",
+   "pause": 0.4,
+   "text": "So if he wants to be that heart specialist, he still has one more step to go..."
+  }
+ ],
+ "cues": {
+  "grad": [
+   "a1",
+   3.5
+  ],
+  "dip": [
+   "a1",
+   4.7
+  ],
+  "evalIn": [
+   "a2",
+   0.2
+  ],
+  "evalT": [
+   "a2",
+   1.5
+  ],
+  "r1": [
+   "a2",
+   2.8
+  ],
+  "r2": [
+   "a2",
+   3.7
+  ],
+  "r3": [
+   "a2",
+   4.6
+  ],
+  "r4": [
+   "a2",
+   5.5
+  ],
+  "pass": [
+   "a3",
+   0.15
+  ],
+  "brainIn": [
+   "a3",
+   0.9
+  ],
+  "lock": [
+   "a3",
+   3.0
+  ],
+  "talk": [
+   "a3",
+   4.4
+  ],
+  "bStart": [
+   "b1",
+   -0.45
+  ],
+  "docBadge": [
+   "b1",
+   1.0
+  ],
+  "cardio": [
+   "b1",
+   3.7
+  ],
+  "g1": [
+   "b2",
+   0.5
+  ],
+  "g2": [
+   "b2",
+   1.3
+  ],
+  "g3": [
+   "b2",
+   2.1
+  ],
+  "g4": [
+   "b2",
+   2.9
+  ],
+  "chart": [
+   "b3",
+   0.3
+  ],
+  "gp": [
+   "b3",
+   1.9
+  ],
+  "cap": [
+   "b3",
+   4.0
+  ],
+  "expert": [
+   "b3",
+   5.6
+  ],
+  "cStart": [
+   "c1",
+   -0.45
+  ],
+  "neq": [
+   "c1",
+   2.2
+  ],
+  "p1": [
+   "c1",
+   0.2
+  ],
+  "p2": [
+   "c1",
+   3.2
+  ],
+  "p3": [
+   "c1",
+   6.2
+  ],
+  "same": [
+   "c2",
+   2.6
+  ],
+  "dStart": [
+   "d1",
+   -0.4
+  ],
+  "goal": [
+   "d1",
+   1.4
+  ],
+  "step": [
+   "d1",
+   3.0
+  ]
+ },
+ "sfx": [
+  {
+   "type": "loop",
+   "sound": "tick",
+   "from": 0.6,
+   "to": [
+    "a1",
+    3.3
+   ],
+   "every": 0.5,
+   "gain": 0.07
+  },
+  {
+   "type": "scribble",
+   "at": [
+    "a1",
+    0.5
+   ]
+  },
+  {
+   "type": "scribble",
+   "at": [
+    "a1",
+    1.9
+   ]
+  },
+  {
+   "type": "cheer",
+   "at": "grad",
+   "d": 2.4
+  },
+  {
+   "type": "pop",
+   "at": "dip",
+   "f": 620
+  },
+  {
+   "type": "sparkle",
+   "at": [
+    "dip",
+    0.1
+   ]
+  },
+  {
+   "type": "whoosh",
+   "at": "evalIn"
+  },
+  {
+   "type": "pop",
+   "at": "evalT",
+   "f": 520
+  },
+  {
+   "type": "pop",
+   "at": "r1",
+   "f": 520
+  },
+  {
+   "type": "pop",
+   "at": "r2",
+   "f": 585
+  },
+  {
+   "type": "pop",
+   "at": "r3",
+   "f": 660
+  },
+  {
+   "type": "pop",
+   "at": "r4",
+   "f": 740
+  },
+  {
+   "type": "thud",
+   "at": "pass"
+  },
+  {
+   "type": "correct",
+   "at": [
+    "pass",
+    0.15
+   ]
+  },
+  {
+   "type": "whoosh",
+   "at": "brainIn"
+  },
+  {
+   "type": "ratchet",
+   "at": [
+    "brainIn",
+    0.4
+   ],
+   "d": 1.5,
+   "r0": 22,
+   "r1": 6
+  },
+  {
+   "type": "lock",
+   "at": "lock"
+  },
+  {
+   "type": "pop",
+   "at": "talk",
+   "f": 560
+  },
+  {
+   "type": "whoosh",
+   "at": "bStart"
+  },
+  {
+   "type": "correct",
+   "at": "docBadge"
+  },
+  {
+   "type": "hmm",
+   "at": "cardio"
+  },
+  {
+   "type": "pop",
+   "at": "g1",
+   "f": 500
+  },
+  {
+   "type": "pop",
+   "at": "g2",
+   "f": 560
+  },
+  {
+   "type": "pop",
+   "at": "g3",
+   "f": 620
+  },
+  {
+   "type": "pop",
+   "at": "g4",
+   "f": 680
+  },
+  {
+   "type": "whoosh",
+   "at": "chart"
+  },
+  {
+   "type": "pop",
+   "at": "gp",
+   "f": 520
+  },
+  {
+   "type": "riser",
+   "at": [
+    "expert",
+    -0.5
+   ]
+  },
+  {
+   "type": "pop",
+   "at": "expert",
+   "f": 440
+  },
+  {
+   "type": "whoosh",
+   "at": "cStart"
+  },
+  {
+   "type": "pop",
+   "at": "neq",
+   "f": 520
+  },
+  {
+   "type": "loop",
+   "sound": "step",
+   "from": "p1",
+   "to": [
+    "p1",
+    0.9
+   ],
+   "every": 0.3
+  },
+  {
+   "type": "loop",
+   "sound": "step",
+   "from": "p2",
+   "to": [
+    "p2",
+    0.9
+   ],
+   "every": 0.3
+  },
+  {
+   "type": "loop",
+   "sound": "step",
+   "from": "p3",
+   "to": [
+    "p3",
+    0.9
+   ],
+   "every": 0.3
+  },
+  {
+   "type": "pop",
+   "at": [
+    "p1",
+    1.3
+   ],
+   "f": 700
+  },
+  {
+   "type": "pop",
+   "at": [
+    "p2",
+    1.3
+   ],
+   "f": 700
+  },
+  {
+   "type": "pop",
+   "at": [
+    "p3",
+    1.3
+   ],
+   "f": 700
+  },
+  {
+   "type": "ding",
+   "at": "same",
+   "f": 659.3,
+   "d": 1.8,
+   "gain": 0.12
+  },
+  {
+   "type": "whoosh",
+   "at": "dStart"
+  },
+  {
+   "type": "sparkle",
+   "at": "goal"
+  },
+  {
+   "type": "hmm",
+   "at": "step"
+  },
+  {
+   "type": "pop",
+   "at": "step",
+   "f": 480
+  }
+ ]
+}

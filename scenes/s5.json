@@ -1,0 +1,538 @@
+{
+ "n": 5,
+ "label": "Post-graduation = LoRA",
+ "lead": 0.7,
+ "tail": 1.0,
+ "segs": [
+  {
+   "id": "a1",
+   "pause": 0.45,
+   "text": "So Johnny wants to be a cardiologist. And now, he has a choice."
+  },
+  {
+   "id": "a2",
+   "pause": 0.35,
+   "text": "Go back to school and start over? A whole new degree, years of his life, and rewriting everything he already knows?"
+  },
+  {
+   "id": "a3",
+   "pause": 0.45,
+   "text": "That's full fine-tuning. It works, but it's expensive, slow, and a bit silly."
+  },
+  {
+   "id": "a4",
+   "pause": 0.8,
+   "text": "Johnny already knows how to be a doctor. He knows how to listen, how to examine, how to stay calm when a patient is scared. Why would he relearn all of that?"
+  },
+  {
+   "id": "b1",
+   "pause": 0.45,
+   "text": "So instead, he does what real doctors do: post-graduation. A specialty program."
+  },
+  {
+   "id": "b2",
+   "pause": 0.4,
+   "text": "For a couple of years, he works beside cardiologists, sees hundreds of heart cases, and learns the things only a heart specialist knows."
+  },
+  {
+   "id": "b3",
+   "pause": 0.8,
+   "text": "What to look for in an E C G. What to worry about first. How to explain a scary diagnosis to someone holding their chest."
+  },
+  {
+   "id": "c1",
+   "pause": 0.4,
+   "text": "Notice what's not happening. Johnny isn't becoming a different person. His foundations stay exactly as they are."
+  },
+  {
+   "id": "c2",
+   "pause": 0.8,
+   "text": "He's just adding a thin layer on top: specialized knowledge, specialized habits, a specialized way of thinking."
+  },
+  {
+   "id": "d1",
+   "pause": 0.4,
+   "text": "That's Lora. In A-I, the original dials stay frozen."
+  },
+  {
+   "id": "d2",
+   "pause": 0.4,
+   "text": "Instead, we attach a tiny set of new dials, often less than one percent of the model's size, and we train only those."
+  },
+  {
+   "id": "d3",
+   "pause": 0.8,
+   "text": "When the model answers, the old dials do their thing, and the small add-on gently nudges the result in one direction. Same brain, a slightly different instinct."
+  },
+  {
+   "id": "e1",
+   "pause": 0.45,
+   "text": "And that's why it's so useful. It's cheap, it's fast, and the add-on is a small file you can keep, share, and swap."
+  },
+  {
+   "id": "e2",
+   "pause": 1.6,
+   "text": "Cardiology today. Pediatrics tomorrow. Same Johnny, new specialty, all without ever touching his diploma."
+  }
+ ],
+ "cues": {
+  "thought": [
+   "a1",
+   1.2
+  ],
+  "fork": [
+   "a1",
+   2.9
+  ],
+  "school": [
+   "a2",
+   0.3
+  ],
+  "years": [
+   "a2",
+   2.7
+  ],
+  "rewrite": [
+   "a2",
+   4.4
+  ],
+  "fft": [
+   "a3",
+   0.2
+  ],
+  "tag1": [
+   "a3",
+   2.3
+  ],
+  "tag2": [
+   "a3",
+   3.3
+  ],
+  "tag3": [
+   "a3",
+   4.0
+  ],
+  "already": [
+   "a4",
+   0
+  ],
+  "skill1": [
+   "a4",
+   2.4
+  ],
+  "skill2": [
+   "a4",
+   3.6
+  ],
+  "skill3": [
+   "a4",
+   4.7
+  ],
+  "why": [
+   "a4",
+   6.9
+  ],
+  "bStart": [
+   "b1",
+   -0.45
+  ],
+  "postgrad": [
+   "b1",
+   2.9
+  ],
+  "spec": [
+   "b1",
+   4.3
+  ],
+  "senior": [
+   "b2",
+   0
+  ],
+  "cases": [
+   "b2",
+   2.6
+  ],
+  "l1": [
+   "b3",
+   0.1
+  ],
+  "l2": [
+   "b3",
+   2.5
+  ],
+  "l3": [
+   "b3",
+   4.1
+  ],
+  "cStart": [
+   "c1",
+   -0.45
+  ],
+  "lock": [
+   "c1",
+   4.4
+  ],
+  "layer": [
+   "c2",
+   0.9
+  ],
+  "t1": [
+   "c2",
+   2.8
+  ],
+  "t2": [
+   "c2",
+   4.1
+  ],
+  "t3": [
+   "c2",
+   5.2
+  ],
+  "lora": [
+   "d1",
+   0.3
+  ],
+  "freeze": [
+   "d1",
+   2.0
+  ],
+  "attach": [
+   "d2",
+   0.9
+  ],
+  "sizebar": [
+   "d2",
+   3.2
+  ],
+  "trainonly": [
+   "d2",
+   5.7
+  ],
+  "d3": [
+   "d3",
+   -0.2
+  ],
+  "q": [
+   "d3",
+   0.3
+  ],
+  "pass": [
+   "d3",
+   1.5
+  ],
+  "nudge": [
+   "d3",
+   4.1
+  ],
+  "same": [
+   "d3",
+   6.6
+  ],
+  "eStart": [
+   "e1",
+   -0.45
+  ],
+  "cheap": [
+   "e1",
+   2.1
+  ],
+  "fast": [
+   "e1",
+   2.9
+  ],
+  "file": [
+   "e1",
+   4.2
+  ],
+  "keep": [
+   "e1",
+   5.4
+  ],
+  "share": [
+   "e1",
+   5.9
+  ],
+  "swapw": [
+   "e1",
+   6.5
+  ],
+  "e2": [
+   "e2",
+   -0.3
+  ],
+  "swap": [
+   "e2",
+   1.6
+  ],
+  "newspec": [
+   "e2",
+   3.4
+  ],
+  "diploma": [
+   "e2",
+   5.2
+  ]
+ },
+ "sfx": [
+  {
+   "type": "pop",
+   "at": "thought",
+   "f": 620
+  },
+  {
+   "type": "pop",
+   "at": "school",
+   "f": 480
+  },
+  {
+   "type": "pop",
+   "at": "years",
+   "f": 560
+  },
+  {
+   "type": "pop",
+   "at": "tag1",
+   "f": 500
+  },
+  {
+   "type": "pop",
+   "at": "tag2",
+   "f": 560
+  },
+  {
+   "type": "pop",
+   "at": "tag3",
+   "f": 620
+  },
+  {
+   "type": "pop",
+   "at": "skill1",
+   "f": 520
+  },
+  {
+   "type": "pop",
+   "at": "skill2",
+   "f": 585
+  },
+  {
+   "type": "pop",
+   "at": "skill3",
+   "f": 660
+  },
+  {
+   "type": "pop",
+   "at": "l1",
+   "f": 520
+  },
+  {
+   "type": "pop",
+   "at": "l2",
+   "f": 585
+  },
+  {
+   "type": "pop",
+   "at": "l3",
+   "f": 660
+  },
+  {
+   "type": "pop",
+   "at": "t1",
+   "f": 520
+  },
+  {
+   "type": "pop",
+   "at": "t2",
+   "f": 585
+  },
+  {
+   "type": "pop",
+   "at": "t3",
+   "f": 660
+  },
+  {
+   "type": "pop",
+   "at": "cheap",
+   "f": 520
+  },
+  {
+   "type": "pop",
+   "at": "fast",
+   "f": 585
+  },
+  {
+   "type": "pop",
+   "at": "file",
+   "f": 660
+  },
+  {
+   "type": "pop",
+   "at": "keep",
+   "f": 700
+  },
+  {
+   "type": "pop",
+   "at": "share",
+   "f": 780
+  },
+  {
+   "type": "pop",
+   "at": "swapw",
+   "f": 880
+  },
+  {
+   "type": "pop",
+   "at": "q",
+   "f": 440
+  },
+  {
+   "type": "pop",
+   "at": "postgrad",
+   "f": 520
+  },
+  {
+   "type": "pop",
+   "at": "sizebar",
+   "f": 520
+  },
+  {
+   "type": "whoosh",
+   "at": "fork"
+  },
+  {
+   "type": "whoosh",
+   "at": "bStart"
+  },
+  {
+   "type": "whoosh",
+   "at": "cStart"
+  },
+  {
+   "type": "whoosh",
+   "at": "eStart"
+  },
+  {
+   "type": "whoosh",
+   "at": "e2"
+  },
+  {
+   "type": "whoosh",
+   "at": "d3"
+  },
+  {
+   "type": "whoosh",
+   "at": "layer",
+   "d": 0.9,
+   "lo": 300,
+   "hi": 2200
+  },
+  {
+   "type": "pop",
+   "at": [
+    "layer",
+    0.95
+   ],
+   "f": 760,
+   "gain": 0.2
+  },
+  {
+   "type": "whoosh",
+   "at": "swap",
+   "d": 0.8,
+   "gain": 0.25
+  },
+  {
+   "type": "pop",
+   "at": [
+    "swap",
+    0.85
+   ],
+   "f": 700,
+   "gain": 0.2
+  },
+  {
+   "type": "thud",
+   "at": "fft"
+  },
+  {
+   "type": "ratchet",
+   "at": "rewrite",
+   "d": 1.8
+  },
+  {
+   "type": "ratchet",
+   "at": "attach",
+   "d": 1.2,
+   "r0": 14,
+   "r1": 26,
+   "gain": 0.08
+  },
+  {
+   "type": "hmm",
+   "at": "why"
+  },
+  {
+   "type": "loop",
+   "sound": "heartbeat",
+   "from": "cases",
+   "to": [
+    "b3",
+    -0.6
+   ],
+   "every": 0.86
+  },
+  {
+   "type": "loop",
+   "sound": "step",
+   "from": [
+    "b1",
+    -0.1
+   ],
+   "to": [
+    "b1",
+    2.3
+   ],
+   "every": 0.34
+  },
+  {
+   "type": "lock",
+   "at": "lock"
+  },
+  {
+   "type": "ding",
+   "at": "lora",
+   "f": 880
+  },
+  {
+   "type": "ding",
+   "at": [
+    "lora",
+    0.12
+   ],
+   "f": 1318.5,
+   "d": 1.4,
+   "gain": 0.1
+  },
+  {
+   "type": "shimmer",
+   "at": "freeze"
+  },
+  {
+   "type": "sparkle",
+   "at": [
+    "nudge",
+    0.7
+   ]
+  },
+  {
+   "type": "sparkle",
+   "at": "diploma"
+  },
+  {
+   "type": "ding",
+   "at": "same",
+   "f": 659.3,
+   "d": 2.2,
+   "gain": 0.1
+  }
+ ]
+}

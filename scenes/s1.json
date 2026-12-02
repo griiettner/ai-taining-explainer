@@ -1,0 +1,148 @@
+{
+ "n": 1,
+ "label": "The hook",
+ "lead": 1.0,
+ "tail": 1.1,
+ "segs": [
+  {
+   "id": "a1",
+   "pause": 0.45,
+   "text": "Most people think training an A-I means pouring knowledge into its brain."
+  },
+  {
+   "id": "a2",
+   "pause": 0.6,
+   "text": "But that's not what happens."
+  },
+  {
+   "id": "a3",
+   "pause": 0.7,
+   "text": "It's much closer to growing up, going to school, and becoming a specialist."
+  },
+  {
+   "id": "a4",
+   "pause": 0.4,
+   "text": "Let me introduce you to Johnny. He'll show you how it works."
+  }
+ ],
+ "cues": {
+  "head": [
+   "a1",
+   0.1
+  ],
+  "funnel": [
+   "a1",
+   1.1
+  ],
+  "books": [
+   "a1",
+   2.2
+  ],
+  "x": [
+   "a2",
+   0.35
+  ],
+  "shift": [
+   "a3",
+   -0.35
+  ],
+  "grow": [
+   "a3",
+   1.0
+  ],
+  "school": [
+   "a3",
+   1.8
+  ],
+  "spec": [
+   "a3",
+   2.9
+  ],
+  "jony": [
+   "a4",
+   0.9
+  ],
+  "wave": [
+   "a4",
+   1.4
+  ],
+  "show": [
+   "a4",
+   2.0
+  ]
+ },
+ "sfx": [
+  {
+   "type": "pop",
+   "at": "head",
+   "f": 440
+  },
+  {
+   "type": "whoosh",
+   "at": "funnel",
+   "d": 0.45,
+   "gain": 0.16
+  },
+  {
+   "type": "pop",
+   "at": [
+    "funnel",
+    0.45
+   ],
+   "f": 520
+  },
+  {
+   "type": "loop",
+   "sound": "page",
+   "from": "books",
+   "to": "x",
+   "every": 0.42,
+   "gain": 0.12
+  },
+  {
+   "type": "buzz",
+   "at": "x"
+  },
+  {
+   "type": "thud",
+   "at": "x",
+   "gain": 0.35
+  },
+  {
+   "type": "whoosh",
+   "at": "shift"
+  },
+  {
+   "type": "pop",
+   "at": "grow",
+   "f": 520
+  },
+  {
+   "type": "pop",
+   "at": "school",
+   "f": 585
+  },
+  {
+   "type": "pop",
+   "at": "spec",
+   "f": 660
+  },
+  {
+   "type": "pop",
+   "at": "jony",
+   "f": 620
+  },
+  {
+   "type": "sparkle",
+   "at": [
+    "jony",
+    0.2
+   ]
+  },
+  {
+   "type": "pop",
+   "at": "show",
+   "f": 700
+  }
+ ]
+}

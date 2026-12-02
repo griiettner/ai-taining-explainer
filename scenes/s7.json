@@ -1,0 +1,444 @@
+{
+ "n": 7,
+ "label": "The hospital = Harness",
+ "lead": 0.7,
+ "tail": 1.4,
+ "segs": [
+  {
+   "id": "a1",
+   "pause": 0.4,
+   "text": "Johnny is eager to go to his patient and confidently talk about the new drug."
+  },
+  {
+   "id": "a2",
+   "pause": 1.1,
+   "text": "But there's still one thing. What if Johnny is wrong?"
+  },
+  {
+   "id": "b1",
+   "pause": 0.4,
+   "text": "That's why the hospital has mandatory policies, where nobody relies on memory or willpower."
+  },
+  {
+   "id": "b2",
+   "pause": 0.35,
+   "text": "Every prescription gets a second look from a pharmacist."
+  },
+  {
+   "id": "b3",
+   "pause": 0.35,
+   "text": "A system flags dangerous drug combinations."
+  },
+  {
+   "id": "b4",
+   "pause": 0.35,
+   "text": "A checklist runs before every surgery."
+  },
+  {
+   "id": "b5",
+   "pause": 0.35,
+   "text": "Sometimes, other doctors are even called in to reason through the case together."
+  },
+  {
+   "id": "b6",
+   "pause": 0.35,
+   "text": "The lab does the math, not Johnny."
+  },
+  {
+   "id": "b7",
+   "pause": 0.4,
+   "text": "And for the big calls, a senior doctor signs off."
+  },
+  {
+   "id": "b8",
+   "pause": 0.8,
+   "text": "If something doesn't add up, it goes back to Johnny to try again."
+  },
+  {
+   "id": "c1",
+   "pause": 0.35,
+   "text": "That's the harness. In A-I, it's everything around the model that isn't the model:"
+  },
+  {
+   "id": "c2",
+   "pause": 0.35,
+   "text": "the tools it can call, the documents it can search, other models, sub-agents,"
+  },
+  {
+   "id": "c3",
+   "pause": 0.45,
+   "text": "the checks on its output, the limits on what it's allowed to do, and the loop that lets it try, verify, and retry."
+  },
+  {
+   "id": "c4",
+   "pause": 0.8,
+   "text": "If you've ever built an agent loop, you've built a harness."
+  },
+  {
+   "id": "d1",
+   "pause": 0.7,
+   "text": "It won't make Johnny perfect. But it makes his mistakes catchable."
+  },
+  {
+   "id": "d2",
+   "pause": 0.4,
+   "text": "A great doctor in a great hospital beats a great doctor alone."
+  }
+ ],
+ "cues": {
+  "doubt": [
+   "a2",
+   0.1
+  ],
+  "wrong": [
+   "a2",
+   1.3
+  ],
+  "pull": [
+   "b1",
+   -0.4
+  ],
+  "policy": [
+   "b1",
+   1.3
+  ],
+  "pharm": [
+   "b2",
+   1.0
+  ],
+  "alert": [
+   "b3",
+   0.6
+  ],
+  "check": [
+   "b4",
+   0.3
+  ],
+  "docs": [
+   "b5",
+   1.0
+  ],
+  "lab": [
+   "b6",
+   0.2
+  ],
+  "senior": [
+   "b7",
+   1.2
+  ],
+  "oops": [
+   "b8",
+   0.3
+  ],
+  "retry": [
+   "b8",
+   1.6
+  ],
+  "cStart": [
+   "c1",
+   -0.4
+  ],
+  "title": [
+   "c1",
+   0.3
+  ],
+  "around": [
+   "c1",
+   1.5
+  ],
+  "tools": [
+   "c2",
+   0.1
+  ],
+  "documents": [
+   "c2",
+   1.4
+  ],
+  "models": [
+   "c2",
+   2.9
+  ],
+  "agents": [
+   "c2",
+   3.6
+  ],
+  "checks": [
+   "c3",
+   0.1
+  ],
+  "limits": [
+   "c3",
+   1.4
+  ],
+  "loop": [
+   "c3",
+   3.5
+  ],
+  "try": [
+   "c3",
+   5.0
+  ],
+  "verify": [
+   "c3",
+   5.5
+  ],
+  "rtry": [
+   "c3",
+   6.0
+  ],
+  "built": [
+   "c4",
+   1.8
+  ],
+  "dStart": [
+   "d1",
+   -0.4
+  ],
+  "mistake": [
+   "d1",
+   0.3
+  ],
+  "shield": [
+   "d1",
+   1.7
+  ],
+  "caught": [
+   "d1",
+   2.9
+  ],
+  "great": [
+   "d2",
+   0.2
+  ],
+  "beats": [
+   "d2",
+   2.1
+  ]
+ },
+ "sfx": [
+  {
+   "type": "loop",
+   "sound": "step",
+   "from": [
+    "a1",
+    -0.2
+   ],
+   "to": [
+    "a1",
+    4.0
+   ],
+   "every": 0.36
+  },
+  {
+   "type": "hmm",
+   "at": "doubt"
+  },
+  {
+   "type": "thud",
+   "at": "wrong",
+   "gain": 0.4
+  },
+  {
+   "type": "whoosh",
+   "at": "pull",
+   "d": 0.8
+  },
+  {
+   "type": "pop",
+   "at": "policy",
+   "f": 520
+  },
+  {
+   "type": "correct",
+   "at": "pharm",
+   "gain": 0.12
+  },
+  {
+   "type": "alert",
+   "at": "alert",
+   "gain": 0.09
+  },
+  {
+   "type": "scribble",
+   "at": "check",
+   "gain": 0.1
+  },
+  {
+   "type": "pop",
+   "at": "docs",
+   "f": 585
+  },
+  {
+   "type": "pop",
+   "at": [
+    "docs",
+    0.18
+   ],
+   "f": 660
+  },
+  {
+   "type": "pop",
+   "at": [
+    "docs",
+    0.36
+   ],
+   "f": 740
+  },
+  {
+   "type": "beep",
+   "at": "lab",
+   "gain": 0.08
+  },
+  {
+   "type": "beep",
+   "at": [
+    "lab",
+    0.2
+   ],
+   "f": 1250,
+   "gain": 0.08
+  },
+  {
+   "type": "scribble",
+   "at": "senior",
+   "d": 0.5,
+   "gain": 0.1
+  },
+  {
+   "type": "pop",
+   "at": [
+    "senior",
+    0.5
+   ],
+   "f": 700
+  },
+  {
+   "type": "buzz",
+   "at": "oops"
+  },
+  {
+   "type": "whoosh",
+   "at": "retry",
+   "d": 1.0,
+   "lo": 400,
+   "hi": 2600
+  },
+  {
+   "type": "pop",
+   "at": [
+    "retry",
+    0.9
+   ],
+   "f": 620
+  },
+  {
+   "type": "whoosh",
+   "at": "cStart"
+  },
+  {
+   "type": "ding",
+   "at": "title",
+   "f": 880
+  },
+  {
+   "type": "ding",
+   "at": [
+    "title",
+    0.12
+   ],
+   "f": 1318.5,
+   "d": 1.4,
+   "gain": 0.1
+  },
+  {
+   "type": "pop",
+   "at": "tools",
+   "f": 480
+  },
+  {
+   "type": "pop",
+   "at": "documents",
+   "f": 540
+  },
+  {
+   "type": "pop",
+   "at": "models",
+   "f": 600
+  },
+  {
+   "type": "pop",
+   "at": "agents",
+   "f": 660
+  },
+  {
+   "type": "pop",
+   "at": "checks",
+   "f": 720
+  },
+  {
+   "type": "pop",
+   "at": "limits",
+   "f": 780
+  },
+  {
+   "type": "ratchet",
+   "at": "loop",
+   "d": 1.2,
+   "r0": 10,
+   "r1": 20,
+   "gain": 0.07
+  },
+  {
+   "type": "pop",
+   "at": "try",
+   "f": 620
+  },
+  {
+   "type": "pop",
+   "at": "verify",
+   "f": 700
+  },
+  {
+   "type": "pop",
+   "at": "rtry",
+   "f": 780
+  },
+  {
+   "type": "sparkle",
+   "at": "built"
+  },
+  {
+   "type": "whoosh",
+   "at": "dStart"
+  },
+  {
+   "type": "buzz",
+   "at": "mistake",
+   "gain": 0.08
+  },
+  {
+   "type": "correct",
+   "at": "caught",
+   "gain": 0.14
+  },
+  {
+   "type": "pop",
+   "at": "great",
+   "f": 520
+  },
+  {
+   "type": "ding",
+   "at": "beats",
+   "f": 659.3,
+   "d": 2.2,
+   "gain": 0.12
+  },
+  {
+   "type": "sparkle",
+   "at": [
+    "beats",
+    0.6
+   ]
+  }
+ ]
+}

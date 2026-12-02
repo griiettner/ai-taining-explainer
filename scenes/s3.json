@@ -1,0 +1,831 @@
+{
+ "n": 3,
+ "label": "Med school = Fine-tuning + RL",
+ "lead": 0.7,
+ "tail": 1.0,
+ "segs": [
+  {
+   "id": "a1",
+   "pause": 0.4,
+   "text": "Years later, Johnny makes it into med school, and on one of his first exams, something unexpected happens."
+  },
+  {
+   "id": "a2",
+   "pause": 0.5,
+   "text": "He gets the answer right, but his teacher still marks it down. Why? Because he rushed. He never asked the patient a single question."
+  },
+  {
+   "id": "a3",
+   "pause": 0.8,
+   "text": "'Johnny,' the teacher says, 'knowing the answer isn't enough. A doctor asks, checks, explains, and is careful.'",
+   "show": "\u201cJony,\u201d the teacher says, \u201cknowing the answer isn't enough. A doctor asks, checks, explains, and is careful.\u201d"
+  },
+  {
+   "id": "a4",
+   "pause": 0.4,
+   "text": "That's what med school really is. Not just facts. Hundreds of cases, good answers next to bad ones, a teacher saying 'more like this, less like that.'",
+   "show": "That's what med school really is. Not just facts. Hundreds of cases, good answers next to bad ones, a teacher saying \u201cmore like this, less like that.\u201d"
+  },
+  {
+   "id": "a5",
+   "pause": 0.8,
+   "text": "Johnny slowly learns how to think, how to speak, and how to behave like a doctor."
+  },
+  {
+   "id": "a6",
+   "pause": 0.45,
+   "text": "In A-I, this is fine-tuning. We show the model examples of good behavior, and the dials turn again."
+  },
+  {
+   "id": "a7",
+   "pause": 0.45,
+   "text": "And notice what's changing: not a pile of facts, but habits. Facts do get in, but blurry."
+  },
+  {
+   "id": "a8",
+   "pause": 1.1,
+   "text": "Johnny remembers how diabetes works, not the exact dose of a rare drug. Training shapes behavior. Facts stay fuzzy."
+  },
+  {
+   "id": "b1",
+   "pause": 0.4,
+   "text": "Then comes the part of med school Johnny loves most: clinical rotations."
+  },
+  {
+   "id": "b2",
+   "pause": 0.6,
+   "text": "He shadows Doctor Rivera on night shift, and this time nobody hands him the answer. He has to try.",
+   "show": "He shadows Dr. Rivera on night shift, and this time nobody hands him the answer. He has to try."
+  },
+  {
+   "id": "b3a",
+   "pause": 0.3,
+   "text": "I'd prescribe this.",
+   "show": "\u201cI'd prescribe this.\u201d"
+  },
+  {
+   "id": "b3b",
+   "pause": 0.45,
+   "text": "Good call.",
+   "show": "\u201cGood call.\u201d"
+  },
+  {
+   "id": "b3c",
+   "pause": 0.3,
+   "text": "I'd send him home.",
+   "show": "\u201cI'd send him home.\u201d"
+  },
+  {
+   "id": "b3d",
+   "pause": 0.7,
+   "text": "Not without checking his allergies.",
+   "show": "\u201cNot without checking his allergies.\u201d"
+  },
+  {
+   "id": "b4",
+   "pause": 0.5,
+   "text": "Over months, Johnny learns what works from the reactions he gets."
+  },
+  {
+   "id": "b5",
+   "pause": 0.8,
+   "text": "And something subtle happens: saying 'I'm not sure, let me check' earns more approval than a confident guess that turns out wrong.",
+   "show": "And something subtle happens: saying \u201cI'm not sure, let me check\u201d earns more approval than a confident guess that turns out wrong."
+  },
+  {
+   "id": "b6",
+   "pause": 0.5,
+   "text": "In A-I, this is reinforcement learning, often with human feedback. The model tries answers, gets scored, and the dials move toward whatever scores higher."
+  },
+  {
+   "id": "b7",
+   "pause": 0.4,
+   "text": "First Johnny learned from examples. Now he learns from consequences. And it's a big reason today's models are often willing to say 'I don't know'.",
+   "show": "First Jony learned from examples. Now he learns from consequences. And it's a big reason today's models are often willing to say \u201cI don't know\u201d."
+  }
+ ],
+ "cues": {
+  "exam": [
+   "a1",
+   3.2
+  ],
+  "right": [
+   "a2",
+   0.7
+  ],
+  "down": [
+   "a2",
+   2.4
+  ],
+  "why": [
+   "a2",
+   3.6
+  ],
+  "rushed": [
+   "a2",
+   4.3
+  ],
+  "noq": [
+   "a2",
+   5.5
+  ],
+  "teacher": [
+   "a3",
+   -0.35
+  ],
+  "say": [
+   "a3",
+   1.4
+  ],
+  "h1": [
+   "a3",
+   4.1
+  ],
+  "h2": [
+   "a3",
+   4.7
+  ],
+  "h3": [
+   "a3",
+   5.2
+  ],
+  "h4": [
+   "a3",
+   5.8
+  ],
+  "a4Start": [
+   "a4",
+   -0.4
+  ],
+  "cases": [
+   "a4",
+   0.5
+  ],
+  "notfacts": [
+   "a4",
+   2.0
+  ],
+  "good": [
+   "a4",
+   4.2
+  ],
+  "bad": [
+   "a4",
+   5.0
+  ],
+  "more": [
+   "a4",
+   6.9
+  ],
+  "less": [
+   "a4",
+   7.8
+  ],
+  "think": [
+   "a5",
+   1.1
+  ],
+  "speak": [
+   "a5",
+   2.1
+  ],
+  "behave": [
+   "a5",
+   3.0
+  ],
+  "ftStart": [
+   "a6",
+   -0.45
+  ],
+  "ft": [
+   "a6",
+   0.9
+  ],
+  "examples": [
+   "a6",
+   2.5
+  ],
+  "turn": [
+   "a6",
+   4.9
+  ],
+  "pile": [
+   "a7",
+   1.4
+  ],
+  "habits": [
+   "a7",
+   2.8
+  ],
+  "blurry": [
+   "a7",
+   4.2
+  ],
+  "diab": [
+   "a8",
+   0.6
+  ],
+  "dose": [
+   "a8",
+   2.4
+  ],
+  "shapes": [
+   "a8",
+   5.1
+  ],
+  "fuzzy": [
+   "a8",
+   6.4
+  ],
+  "bStart": [
+   "b1",
+   -0.45
+  ],
+  "rot": [
+   "b1",
+   2.9
+  ],
+  "rivera": [
+   "b2",
+   -0.1
+  ],
+  "nokey": [
+   "b2",
+   2.9
+  ],
+  "try": [
+   "b2",
+   5.0
+  ],
+  "j1": [
+   "b3a",
+   0.0
+  ],
+  "r1": [
+   "b3b",
+   0.0
+  ],
+  "j2": [
+   "b3c",
+   0.0
+  ],
+  "r2": [
+   "b3d",
+   0.0
+  ],
+  "months": [
+   "b4",
+   0.1
+  ],
+  "b5Start": [
+   "b5",
+   -0.25
+  ],
+  "unsure": [
+   "b5",
+   1.8
+  ],
+  "approve": [
+   "b5",
+   3.9
+  ],
+  "guess": [
+   "b5",
+   4.9
+  ],
+  "wrong": [
+   "b5",
+   6.4
+  ],
+  "rlStart": [
+   "b6",
+   -0.45
+  ],
+  "rl": [
+   "b6",
+   1.1
+  ],
+  "human": [
+   "b6",
+   3.0
+  ],
+  "try1": [
+   "b6",
+   4.5
+  ],
+  "move": [
+   "b6",
+   6.6
+  ],
+  "ex": [
+   "b7",
+   0.5
+  ],
+  "cons": [
+   "b7",
+   2.4
+  ],
+  "idk": [
+   "b7",
+   6.5
+  ]
+ },
+ "sfx": [
+  {
+   "type": "bell",
+   "at": 0.15,
+   "gain": 0.07
+  },
+  {
+   "type": "loop",
+   "sound": "step",
+   "from": 0.3,
+   "to": 2.3,
+   "every": 0.34
+  },
+  {
+   "type": "whoosh",
+   "at": "exam"
+  },
+  {
+   "type": "correct",
+   "at": "right"
+  },
+  {
+   "type": "thud",
+   "at": "down",
+   "gain": 0.4
+  },
+  {
+   "type": "buzz",
+   "at": [
+    "down",
+    0.5
+   ],
+   "gain": 0.09
+  },
+  {
+   "type": "hmm",
+   "at": "why"
+  },
+  {
+   "type": "pop",
+   "at": "rushed",
+   "f": 520
+  },
+  {
+   "type": "pop",
+   "at": "noq",
+   "f": 440
+  },
+  {
+   "type": "whoosh",
+   "at": "teacher"
+  },
+  {
+   "type": "pop",
+   "at": "say",
+   "f": 480
+  },
+  {
+   "type": "pop",
+   "at": "h1",
+   "f": 520
+  },
+  {
+   "type": "pop",
+   "at": "h2",
+   "f": 585
+  },
+  {
+   "type": "pop",
+   "at": "h3",
+   "f": 660
+  },
+  {
+   "type": "pop",
+   "at": "h4",
+   "f": 740
+  },
+  {
+   "type": "whoosh",
+   "at": "a4Start"
+  },
+  {
+   "type": "loop",
+   "sound": "page",
+   "from": "good",
+   "to": [
+    "a5",
+    4.0
+   ],
+   "every": 1.1,
+   "gain": 0.1
+  },
+  {
+   "type": "pop",
+   "at": "good",
+   "f": 585
+  },
+  {
+   "type": "pop",
+   "at": "bad",
+   "f": 440
+  },
+  {
+   "type": "correct",
+   "at": "more",
+   "gain": 0.12
+  },
+  {
+   "type": "buzz",
+   "at": "less",
+   "gain": 0.07
+  },
+  {
+   "type": "pop",
+   "at": "think",
+   "f": 520
+  },
+  {
+   "type": "pop",
+   "at": "speak",
+   "f": 585
+  },
+  {
+   "type": "pop",
+   "at": "behave",
+   "f": 660
+  },
+  {
+   "type": "whoosh",
+   "at": "ftStart"
+  },
+  {
+   "type": "ding",
+   "at": "ft",
+   "f": 880
+  },
+  {
+   "type": "ding",
+   "at": [
+    "ft",
+    0.12
+   ],
+   "f": 1318.5,
+   "d": 1.4,
+   "gain": 0.1
+  },
+  {
+   "type": "loop",
+   "sound": "page",
+   "from": "examples",
+   "to": [
+    "examples",
+    2.8
+   ],
+   "every": 0.5,
+   "gain": 0.1
+  },
+  {
+   "type": "ratchet",
+   "at": "turn",
+   "d": 2.0
+  },
+  {
+   "type": "pop",
+   "at": "pile",
+   "f": 440
+  },
+  {
+   "type": "buzz",
+   "at": [
+    "pile",
+    0.7
+   ],
+   "gain": 0.07
+  },
+  {
+   "type": "correct",
+   "at": "habits",
+   "gain": 0.12
+  },
+  {
+   "type": "shimmer",
+   "at": "blurry",
+   "gain": 0.1
+  },
+  {
+   "type": "pop",
+   "at": "diab",
+   "f": 585
+  },
+  {
+   "type": "pop",
+   "at": "dose",
+   "f": 440
+  },
+  {
+   "type": "ding",
+   "at": "shapes",
+   "f": 659.3,
+   "d": 2.0,
+   "gain": 0.1
+  },
+  {
+   "type": "shimmer",
+   "at": "fuzzy",
+   "gain": 0.1
+  },
+  {
+   "type": "whoosh",
+   "at": "bStart"
+  },
+  {
+   "type": "pop",
+   "at": "rot",
+   "f": 520
+  },
+  {
+   "type": "loop",
+   "sound": "step",
+   "from": [
+    "b2",
+    -0.2
+   ],
+   "to": [
+    "b2",
+    1.7
+   ],
+   "every": 0.34
+  },
+  {
+   "type": "loop",
+   "sound": "tick",
+   "from": [
+    "b1",
+    0.2
+   ],
+   "to": [
+    "b2",
+    5.5
+   ],
+   "every": 1.0,
+   "gain": 0.05
+  },
+  {
+   "type": "pop",
+   "at": "nokey",
+   "f": 440
+  },
+  {
+   "type": "pop",
+   "at": "try",
+   "f": 660
+  },
+  {
+   "type": "pop",
+   "at": "j1",
+   "f": 520
+  },
+  {
+   "type": "pop",
+   "at": "r1",
+   "f": 620
+  },
+  {
+   "type": "correct",
+   "at": [
+    "r1",
+    0.3
+   ]
+  },
+  {
+   "type": "pop",
+   "at": "j2",
+   "f": 520
+  },
+  {
+   "type": "pop",
+   "at": "r2",
+   "f": 400
+  },
+  {
+   "type": "buzz",
+   "at": [
+    "r2",
+    0.3
+   ],
+   "gain": 0.1
+  },
+  {
+   "type": "pop",
+   "at": [
+    "months",
+    0.5
+   ],
+   "f": 660,
+   "gain": 0.1
+  },
+  {
+   "type": "pop",
+   "at": [
+    "months",
+    0.88
+   ],
+   "f": 400,
+   "gain": 0.1
+  },
+  {
+   "type": "pop",
+   "at": [
+    "months",
+    1.26
+   ],
+   "f": 660,
+   "gain": 0.1
+  },
+  {
+   "type": "pop",
+   "at": [
+    "months",
+    1.64
+   ],
+   "f": 700,
+   "gain": 0.1
+  },
+  {
+   "type": "pop",
+   "at": [
+    "months",
+    2.02
+   ],
+   "f": 400,
+   "gain": 0.1
+  },
+  {
+   "type": "pop",
+   "at": [
+    "months",
+    2.4
+   ],
+   "f": 700,
+   "gain": 0.1
+  },
+  {
+   "type": "pop",
+   "at": [
+    "months",
+    2.78
+   ],
+   "f": 740,
+   "gain": 0.1
+  },
+  {
+   "type": "pop",
+   "at": [
+    "months",
+    3.16
+   ],
+   "f": 780,
+   "gain": 0.1
+  },
+  {
+   "type": "whoosh",
+   "at": "b5Start",
+   "gain": 0.15
+  },
+  {
+   "type": "pop",
+   "at": "unsure",
+   "f": 520
+  },
+  {
+   "type": "correct",
+   "at": "approve"
+  },
+  {
+   "type": "pop",
+   "at": "guess",
+   "f": 480
+  },
+  {
+   "type": "thud",
+   "at": "wrong",
+   "gain": 0.35
+  },
+  {
+   "type": "buzz",
+   "at": [
+    "wrong",
+    0.15
+   ],
+   "gain": 0.09
+  },
+  {
+   "type": "whoosh",
+   "at": "rlStart"
+  },
+  {
+   "type": "ding",
+   "at": "rl",
+   "f": 880
+  },
+  {
+   "type": "ding",
+   "at": [
+    "rl",
+    0.12
+   ],
+   "f": 1318.5,
+   "d": 1.4,
+   "gain": 0.1
+  },
+  {
+   "type": "riser",
+   "at": "try1",
+   "d": 0.8,
+   "gain": 0.08
+  },
+  {
+   "type": "buzz",
+   "at": [
+    "try1",
+    1.0
+   ],
+   "gain": 0.06
+  },
+  {
+   "type": "riser",
+   "at": [
+    "try1",
+    1.6
+   ],
+   "d": 0.8,
+   "gain": 0.08
+  },
+  {
+   "type": "correct",
+   "at": [
+    "try1",
+    2.6
+   ],
+   "gain": 0.1
+  },
+  {
+   "type": "riser",
+   "at": [
+    "try1",
+    3.0
+   ],
+   "d": 0.8,
+   "gain": 0.08
+  },
+  {
+   "type": "correct",
+   "at": [
+    "try1",
+    4.0
+   ],
+   "gain": 0.12
+  },
+  {
+   "type": "ratchet",
+   "at": "move",
+   "d": 2.4,
+   "gain": 0.08
+  },
+  {
+   "type": "pop",
+   "at": "ex",
+   "f": 520
+  },
+  {
+   "type": "pop",
+   "at": "cons",
+   "f": 620
+  },
+  {
+   "type": "pop",
+   "at": "idk",
+   "f": 660
+  },
+  {
+   "type": "sparkle",
+   "at": [
+    "idk",
+    0.5
+   ]
+  },
+  {
+   "type": "pop",
+   "at": "notfacts",
+   "f": 480
+  },
+  {
+   "type": "page",
+   "at": "cases",
+   "gain": 0.12
+  }
+ ]
+}

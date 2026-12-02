@@ -1,0 +1,354 @@
+{
+ "n": 2,
+ "label": "Middle school = Pretraining",
+ "lead": 0.7,
+ "tail": 1.1,
+ "segs": [
+  {
+   "id": "a1",
+   "pause": 0.5,
+   "text": "Meet little Johnny. He's in middle school, and he dreams of becoming a cardiologist one day."
+  },
+  {
+   "id": "a2",
+   "pause": 0.4,
+   "text": "But right now, he's just learning the basics."
+  },
+  {
+   "id": "a3",
+   "pause": 0.7,
+   "text": "Math, English, history, geography, civics, and more, first in middle school, then in high school."
+  },
+  {
+   "id": "b1",
+   "pause": 0.5,
+   "text": "Nobody is teaching him medicine yet. He's learning how to read, write, reason, and understand the world."
+  },
+  {
+   "id": "b2",
+   "pause": 0.8,
+   "text": "In A-I, we call this pretraining."
+  },
+  {
+   "id": "c1",
+   "pause": 0.4,
+   "text": "And inside Johnny's head, every lesson turns tiny dials, billions of them."
+  },
+  {
+   "id": "c2",
+   "pause": 0.8,
+   "text": "We call them weights."
+  },
+  {
+   "id": "d1",
+   "pause": 0.4,
+   "text": "By the end, Johnny can talk about almost anything. But he's nowhere near a doctor yet."
+  }
+ ],
+ "cues": {
+  "name": [
+   "a1",
+   0.3
+  ],
+  "poster": [
+   "a1",
+   3.2
+  ],
+  "books": [
+   "a2",
+   0.9
+  ],
+  "math": [
+   "a3",
+   0.05
+  ],
+  "eng": [
+   "a3",
+   0.55
+  ],
+  "hist": [
+   "a3",
+   1.15
+  ],
+  "geo": [
+   "a3",
+   1.75
+  ],
+  "civ": [
+   "a3",
+   2.5
+  ],
+  "more": [
+   "a3",
+   3.05
+  ],
+  "mid": [
+   "a3",
+   3.7
+  ],
+  "high": [
+   "a3",
+   4.75
+  ],
+  "bStart": [
+   "b1",
+   -0.3
+  ],
+  "notyet": [
+   "b1",
+   1.2
+  ],
+  "r1": [
+   "b1",
+   3.1
+  ],
+  "r2": [
+   "b1",
+   3.6
+  ],
+  "r3": [
+   "b1",
+   4.1
+  ],
+  "r4": [
+   "b1",
+   4.8
+  ],
+  "pre": [
+   "b2",
+   0.9
+  ],
+  "cStart": [
+   "c1",
+   -0.45
+  ],
+  "spin": [
+   "c1",
+   1.6
+  ],
+  "billions": [
+   "c1",
+   3.4
+  ],
+  "weights": [
+   "c2",
+   0.45
+  ],
+  "dStart": [
+   "d1",
+   -0.45
+  ],
+  "talk": [
+   "d1",
+   0.8
+  ],
+  "near": [
+   "d1",
+   3.0
+  ],
+  "yet": [
+   "d1",
+   4.0
+  ]
+ },
+ "sfx": [
+  {
+   "type": "pop",
+   "at": "name",
+   "f": 520
+  },
+  {
+   "type": "pop",
+   "at": "poster",
+   "f": 600
+  },
+  {
+   "type": "heartbeat",
+   "at": [
+    "poster",
+    0.3
+   ],
+   "gain": 0.22
+  },
+  {
+   "type": "heartbeat",
+   "at": [
+    "poster",
+    1.1
+   ],
+   "gain": 0.22
+  },
+  {
+   "type": "page",
+   "at": "books",
+   "gain": 0.18
+  },
+  {
+   "type": "pop",
+   "at": [
+    "books",
+    0.05
+   ],
+   "f": 480
+  },
+  {
+   "type": "pop",
+   "at": "math",
+   "f": 440
+  },
+  {
+   "type": "pop",
+   "at": "eng",
+   "f": 494
+  },
+  {
+   "type": "pop",
+   "at": "hist",
+   "f": 554
+  },
+  {
+   "type": "pop",
+   "at": "geo",
+   "f": 587
+  },
+  {
+   "type": "pop",
+   "at": "civ",
+   "f": 659
+  },
+  {
+   "type": "pop",
+   "at": "more",
+   "f": 740
+  },
+  {
+   "type": "bell",
+   "at": "mid",
+   "d": 0.8,
+   "gain": 0.06
+  },
+  {
+   "type": "riser",
+   "at": [
+    "high",
+    -0.3
+   ],
+   "d": 0.7
+  },
+  {
+   "type": "sparkle",
+   "at": [
+    "high",
+    0.3
+   ]
+  },
+  {
+   "type": "whoosh",
+   "at": "bStart",
+   "gain": 0.14
+  },
+  {
+   "type": "thud",
+   "at": "notyet",
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "at": "r1",
+   "f": 520
+  },
+  {
+   "type": "pop",
+   "at": "r2",
+   "f": 585
+  },
+  {
+   "type": "pop",
+   "at": "r3",
+   "f": 660
+  },
+  {
+   "type": "pop",
+   "at": "r4",
+   "f": 740
+  },
+  {
+   "type": "ding",
+   "at": "pre",
+   "f": 784
+  },
+  {
+   "type": "whoosh",
+   "at": "cStart"
+  },
+  {
+   "type": "ratchet",
+   "at": "spin",
+   "d": 2.2,
+   "r0": 8,
+   "r1": 20
+  },
+  {
+   "type": "pop",
+   "at": "billions",
+   "f": 620
+  },
+  {
+   "type": "ding",
+   "at": "weights",
+   "f": 880
+  },
+  {
+   "type": "ding",
+   "at": [
+    "weights",
+    0.12
+   ],
+   "f": 1318.5,
+   "d": 1.4,
+   "gain": 0.1
+  },
+  {
+   "type": "whoosh",
+   "at": "dStart"
+  },
+  {
+   "type": "pop",
+   "at": "talk",
+   "f": 520
+  },
+  {
+   "type": "pop",
+   "at": [
+    "talk",
+    0.35
+   ],
+   "f": 585
+  },
+  {
+   "type": "pop",
+   "at": [
+    "talk",
+    0.7
+   ],
+   "f": 660
+  },
+  {
+   "type": "pop",
+   "at": [
+    "talk",
+    1.05
+   ],
+   "f": 740
+  },
+  {
+   "type": "hmm",
+   "at": "near"
+  },
+  {
+   "type": "pop",
+   "at": "yet",
+   "f": 440
+  }
+ ]
+}

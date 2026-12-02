@@ -1,0 +1,449 @@
+{
+ "n": 6,
+ "label": "The library = RAG",
+ "lead": 0.7,
+ "tail": 1.2,
+ "segs": [
+  {
+   "id": "a1",
+   "pause": 0.45,
+   "text": "It's two A M, and Doctor Johnny has a patient on a heart drug that was approved just last month. He's never heard of it.",
+   "show": "It's 2 a.m., and Dr. Jony has a patient on a heart drug that was approved just last month. He's never heard of it."
+  },
+  {
+   "id": "a2",
+   "pause": 0.8,
+   "text": "He has two options. He could guess, and sound confident doing it. Or he could walk to the hospital library."
+  },
+  {
+   "id": "b1",
+   "pause": 0.45,
+   "text": "A good doctor walks to the library. The librarian finds the right pages, Johnny reads them, then he treats the patient."
+  },
+  {
+   "id": "b2",
+   "pause": 0.4,
+   "text": "And here's the key part: Johnny didn't go back to school, and he didn't earn another certificate."
+  },
+  {
+   "id": "b3",
+   "pause": 0.8,
+   "text": "His brain didn't change at all. He just looked something up."
+  },
+  {
+   "id": "c1",
+   "pause": 0.45,
+   "text": "That's rag, retrieval augmented generation.",
+   "show": "That's RAG, retrieval-augmented generation."
+  },
+  {
+   "id": "c2",
+   "pause": 0.45,
+   "text": "A question comes in, a search finds the relevant documents, and they're placed next to the question for the model to read."
+  },
+  {
+   "id": "c3",
+   "pause": 0.8,
+   "text": "It's always up to date, easy to correct, and you can point to the source."
+  },
+  {
+   "id": "d1",
+   "pause": 0.45,
+   "text": "The catch: if the librarian hands over the wrong book, Johnny will confidently use it."
+  },
+  {
+   "id": "d2",
+   "pause": 0.4,
+   "text": "And when there's no book at all, a doctor who doesn't know often just guesses. In A-I, that's called a hallucination."
+  }
+ ],
+ "cues": {
+  "clock": 0.5,
+  "chart": [
+   "a1",
+   2.0
+  ],
+  "newtag": [
+   "a1",
+   4.1
+  ],
+  "never": [
+   "a1",
+   5.9
+  ],
+  "opt": [
+   "a2",
+   0.2
+  ],
+  "guess": [
+   "a2",
+   1.5
+  ],
+  "lib": [
+   "a2",
+   4.0
+  ],
+  "pick": [
+   "a2",
+   5.4
+  ],
+  "bStart": [
+   "b1",
+   -0.45
+  ],
+  "find": [
+   "b1",
+   2.5
+  ],
+  "read": [
+   "b1",
+   4.5
+  ],
+  "treat": [
+   "b1",
+   5.7
+  ],
+  "b2In": [
+   "b2",
+   0.2
+  ],
+  "notSchool": [
+   "b2",
+   1.5
+  ],
+  "notCert": [
+   "b2",
+   3.4
+  ],
+  "b3In": [
+   "b3",
+   -0.2
+  ],
+  "unchanged": [
+   "b3",
+   0.6
+  ],
+  "looked": [
+   "b3",
+   1.9
+  ],
+  "cStart": [
+   "c1",
+   -0.45
+  ],
+  "rag": [
+   "c1",
+   0.3
+  ],
+  "flow": [
+   "c2",
+   -0.3
+  ],
+  "q": [
+   "c2",
+   0.2
+  ],
+  "search": [
+   "c2",
+   1.3
+  ],
+  "found": [
+   "c2",
+   2.5
+  ],
+  "place": [
+   "c2",
+   3.6
+  ],
+  "model": [
+   "c2",
+   5.0
+  ],
+  "answer": [
+   "c2",
+   6.2
+  ],
+  "k1": [
+   "c3",
+   0.4
+  ],
+  "k2": [
+   "c3",
+   1.5
+  ],
+  "k3": [
+   "c3",
+   2.4
+  ],
+  "dStart": [
+   "d1",
+   -0.45
+  ],
+  "wrong": [
+   "d1",
+   1.4
+  ],
+  "use": [
+   "d1",
+   3.3
+  ],
+  "noBook": [
+   "d2",
+   0.3
+  ],
+  "guess2": [
+   "d2",
+   2.4
+  ],
+  "halluc": [
+   "d2",
+   5.3
+  ]
+ },
+ "sfx": [
+  {
+   "type": "loop",
+   "sound": "tick",
+   "from": 0.5,
+   "to": [
+    "a1",
+    6.5
+   ],
+   "every": 1.0,
+   "gain": 0.08
+  },
+  {
+   "type": "pop",
+   "at": "clock",
+   "f": 440
+  },
+  {
+   "type": "page",
+   "at": "chart"
+  },
+  {
+   "type": "pop",
+   "at": "newtag",
+   "f": 700
+  },
+  {
+   "type": "hmm",
+   "at": "never"
+  },
+  {
+   "type": "whoosh",
+   "at": "opt"
+  },
+  {
+   "type": "pop",
+   "at": "guess",
+   "f": 480
+  },
+  {
+   "type": "buzz",
+   "at": [
+    "guess",
+    0.5
+   ],
+   "gain": 0.08
+  },
+  {
+   "type": "pop",
+   "at": "lib",
+   "f": 620
+  },
+  {
+   "type": "correct",
+   "at": "pick"
+  },
+  {
+   "type": "whoosh",
+   "at": "bStart"
+  },
+  {
+   "type": "loop",
+   "sound": "step",
+   "from": [
+    "b1",
+    -0.1
+   ],
+   "to": [
+    "b1",
+    2.2
+   ],
+   "every": 0.34
+  },
+  {
+   "type": "sparkle",
+   "at": "find"
+  },
+  {
+   "type": "page",
+   "at": [
+    "find",
+    0.9
+   ]
+  },
+  {
+   "type": "page",
+   "at": "read"
+  },
+  {
+   "type": "correct",
+   "at": "treat"
+  },
+  {
+   "type": "whoosh",
+   "at": "b2In",
+   "gain": 0.15
+  },
+  {
+   "type": "pop",
+   "at": "notSchool",
+   "f": 500
+  },
+  {
+   "type": "thud",
+   "at": [
+    "notSchool",
+    0.5
+   ],
+   "gain": 0.3
+  },
+  {
+   "type": "pop",
+   "at": "notCert",
+   "f": 560
+  },
+  {
+   "type": "thud",
+   "at": [
+    "notCert",
+    0.5
+   ],
+   "gain": 0.3
+  },
+  {
+   "type": "whoosh",
+   "at": "b3In",
+   "gain": 0.15
+  },
+  {
+   "type": "lock",
+   "at": "unchanged",
+   "gain": 0.22
+  },
+  {
+   "type": "pop",
+   "at": "looked",
+   "f": 660
+  },
+  {
+   "type": "whoosh",
+   "at": "cStart"
+  },
+  {
+   "type": "ding",
+   "at": "rag",
+   "f": 880
+  },
+  {
+   "type": "ding",
+   "at": [
+    "rag",
+    0.12
+   ],
+   "f": 1318.5,
+   "d": 1.4,
+   "gain": 0.1
+  },
+  {
+   "type": "whoosh",
+   "at": "flow",
+   "gain": 0.15
+  },
+  {
+   "type": "pop",
+   "at": "q",
+   "f": 440
+  },
+  {
+   "type": "pop",
+   "at": "search",
+   "f": 520
+  },
+  {
+   "type": "sparkle",
+   "at": "found"
+  },
+  {
+   "type": "page",
+   "at": "place"
+  },
+  {
+   "type": "page",
+   "at": [
+    "place",
+    0.25
+   ]
+  },
+  {
+   "type": "pop",
+   "at": "model",
+   "f": 585
+  },
+  {
+   "type": "correct",
+   "at": "answer"
+  },
+  {
+   "type": "pop",
+   "at": "k1",
+   "f": 520
+  },
+  {
+   "type": "pop",
+   "at": "k2",
+   "f": 585
+  },
+  {
+   "type": "pop",
+   "at": "k3",
+   "f": 660
+  },
+  {
+   "type": "whoosh",
+   "at": "dStart"
+  },
+  {
+   "type": "page",
+   "at": "wrong"
+  },
+  {
+   "type": "buzz",
+   "at": "use",
+   "gain": 0.1
+  },
+  {
+   "type": "whoosh",
+   "at": "noBook",
+   "gain": 0.16
+  },
+  {
+   "type": "hmm",
+   "at": "guess2"
+  },
+  {
+   "type": "thud",
+   "at": "halluc"
+  },
+  {
+   "type": "buzz",
+   "at": [
+    "halluc",
+    0.12
+   ],
+   "gain": 0.08
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}svg{display:block}</style></head>
+<body>
+<svg id="stage" xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"></svg>
+<script src="lib.js"></script>
+<script>
+// YouTube thumbnails, drawn with the same library as the video. drawThumb('a' | 'b' | 'c')
+const BIG = (s, x, y, size, fill, a = 'start', stroke = '') => `<text x="${x}" y="${y}" font-family="${FONT}" font-size="${size}" font-weight="800" fill="${fill}" text-anchor="${a}" dominant-baseline="central" ${stroke ? `stroke="${stroke}" stroke-width="${size * .1}" paint-order="stroke" stroke-linejoin="round"` : ''}>${esc(s)}</text>`;
+const pill = (s, x, y, size, bg, fg = '#fff') => G(chip(s, { size, bg, fg, sw: 6, padX: size * .7 }), { x, y });
+
+function thumbA() {   // dark: "AI goes to med school"
+  let s = `<rect width="1920" height="1080" fill="${C.night}"/><circle cx="700" cy="420" r="900" fill="url(#gNight)"/>`;
+  s += `<circle cx="1545" cy="585" r="455" fill="${C.amber}" opacity=".35" filter="url(#blur)"/><circle cx="1545" cy="585" r="430" fill="${C.bg}" stroke="${C.amber}" stroke-width="12"/>`;
+  s += G(jony(1, 'grad', { mood: 'grin', armR: 0.95 }), { x: 1520, y: 1000, s: 2.0 });
+  s += G(diploma('Dr. Jony'), { x: 1800, y: 300, s: 0.6, r: 9 });
+  s += BIG('AI GOES TO', 90, 170, 128, '#fff');
+  s += BIG('MED SCHOOL', 84, 335, 142, C.amber);
+  s += `<rect x="92" y="440" width="560" height="10" rx="5" fill="${C.coral}"/>`;
+  s += T('what training really does', 92, 520, 60, { fill: '#fff', a: 'start', w: 600, o: .9 });
+  s += pill('Fine-tuning', 250, 700, 54, C.teal) + pill('LoRA', 585, 700, 54, C.amber, C.ink) + pill('RAG', 800, 700, 54, C.coral);
+  s += pill('Weights', 200, 840, 54, '#fff', C.ink) + pill('Harness', 505, 840, 54, C.blue);
+  s += G(brain(0.4, { ol: '#FFFFFF', wig: 1 }), { x: 880, y: 905, s: 0.42, r: -6 });
+  return s;
+}
+function thumbB() {   // cream: myth-buster
+  let s = `<rect width="1920" height="1080" fill="${C.bg}"/><ellipse cx="960" cy="1010" rx="1000" ry="90" fill="${C.ground}"/>`;
+  // books pouring through a funnel into a brain
+  s += G(book(C.teal), { x: 250, y: 130, s: 1.0, r: -24 }) + G(book(C.coral), { x: 420, y: 80, s: 1.0, r: 10 }) + G(book(C.blue), { x: 600, y: 140, s: 1.0, r: 28 });
+  s += `<path d="M230 250 H650 L500 420 V500 H380 V420 Z" fill="${C.amber}" stroke="${C.ink}" stroke-width="9" stroke-linejoin="round"/><ellipse cx="440" cy="250" rx="210" ry="34" fill="#FFD36B" stroke="${C.ink}" stroke-width="9"/>`;
+  s += G(brain(0.4, { wig: 1 }), { x: 440, y: 730, s: 0.95 });
+  s += `<path d="M110 150 L790 960 M790 150 L110 960" stroke="#fff" stroke-width="92" stroke-linecap="round"/><path d="M110 150 L790 960 M790 150 L110 960" stroke="${C.coral}" stroke-width="62" stroke-linecap="round"/>`;
+  s += BIG('AI TRAINING', 900, 170, 134, C.ink);
+  s += BIG('≠ MEMORIZING', 898, 335, 106, C.coral);
+  s += G(speech(560, 190), { x: 1210, y: 640, s: 1 }) + T("It's more like", 1210, 605, 56) + T('going to school!', 1210, 675, 56, { fill: C.tealD });
+  s += G(jony(1, 'kid', { mood: 'grin', armR: 0.95 }), { x: 1690, y: 1045, s: 1.42 });
+  return s;
+}
+function thumbC() {   // cream: Jony grows up
+  let s = `<rect width="1920" height="1080" fill="${C.bg}"/><ellipse cx="960" cy="965" rx="1000" ry="80" fill="${C.ground}"/>`;
+  s += BIG('HOW AI', 960, 120, 150, C.ink, 'middle') + BIG('REALLY LEARNS', 960, 280, 168, C.coral, 'middle');
+  s += `<line x1="250" y1="930" x2="1700" y2="930" stroke="${C.ink}" stroke-width="7" stroke-dasharray="4 26" stroke-linecap="round" opacity=".5"/>`;
+  const row = [['kid', 250, 1.12, 'Pretraining', C.amber, C.ink], ['student', 620, 1.3, 'Fine-tuning', C.teal, '#fff'], ['grad', 990, 1.34, 'Diploma', C.ink, '#fff'], ['doctor', 1350, 1.34, 'LoRA', C.coral, '#fff'], ['doctor', 1700, 1.34, 'RAG', C.blue, '#fff']];
+  row.forEach(([age, x, sc, lab, bg, fg], i) => {
+    s += G(jony(1 + i, age, { mood: i === 2 ? 'grin' : 'smile', armR: i === 0 ? 0.95 : 0 }), { x, y: 925, s: sc });
+    if (i === 3) s += G(badge('cardio', 40), { x: x + 48, y: 925 - 262, s: 1.25 });
+    if (i === 4) s += G(book(C.teal, 'RAG'), { x: x + 150, y: 925 - 200, s: 0.95, r: 12 });
+    s += pill(lab, x, 1010, 46, bg, fg);
+  });
+  return s;
+}
+window.drawThumb = k => { document.getElementById('stage').innerHTML = DEFS + ({ a: thumbA, b: thumbB, c: thumbC })[k](); };
+drawThumb(new URLSearchParams(location.search).get('v') || 'a');
+</script>
+</body></html>
